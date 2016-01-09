@@ -1,0 +1,3 @@
+# gamemode-aegis
+The name of the server is Aegis Survivial. It is a new gamemode called "Modern Warfare". The background story of this server is:
+ In an alternate universe, after a failed NATO operation in the country of Aegia, the countries of NATO abandons their troops there to fend for themselves and blocks all media coverage of the area and situation. Aegia is ruled by terrorists and insurgents, you are a former soldier of NATO, you will survive on anything and everything you find. You will look for food,water,medicine,weapons,ammunition,vehicles and best of all, companions. You can form squads with other soldiers or destroy them and take their supplies; The choice is yours.
